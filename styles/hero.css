@@ -1,0 +1,541 @@
+/* ================================
+   HERO SECTION
+================================ */
+
+.hero {
+    position: relative;
+    min-height: 590px;
+    padding: 125px 5.5% 35px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #090710;
+}
+
+.hero-background-glow {
+    position: absolute;
+    top: -180px;
+    right: -100px;
+    width: 650px;
+    height: 650px;
+    background: radial-gradient(circle,
+            rgba(111, 39, 192, 0.2),
+            transparent 70%);
+    pointer-events: none;
+}
+
+.hero-container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1440px;
+    min-height: 430px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+
+/* ================================
+   HERO CONTENT
+================================ */
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    padding-bottom: 10px;
+}
+
+/* AVAILABILITY */
+
+.availability-badge {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+    padding: 9px 15px;
+    color: #e7e1ef;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.availability-dot {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #36d989;
+    box-shadow: 0 0 12px rgba(54, 217, 137, 0.6);
+}
+
+/* HEADING */
+
+.hero-heading {
+    color: #fff;
+    font-size: clamp(42px, 5.1vw, 68px);
+    font-weight: 800;
+    letter-spacing: -3.5px;
+    line-height: 0.99;
+}
+
+.hero-name {
+    display: inline-block;
+    position: relative;
+    margin-left: 3px;
+    color: #b77aff;
+    font-family: var(--font-display);
+    font-size: 1.12em;
+    font-weight: 500;
+    font-style: italic;
+    letter-spacing: -3px;
+}
+
+.hero-name::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    bottom: -5px;
+    width: 95%;
+    height: 3px;
+    border-radius: 50%;
+    background: #a75aff;
+    transform: rotate(-5deg);
+}
+
+.hero-highlight {
+    color: #b77aff;
+}
+
+/* DESCRIPTION */
+
+.hero-description {
+    margin-top: 22px;
+}
+
+.hero-description p {
+    color: #d4cedd;
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.hero-description p:first-child {
+    color: #fff;
+    font-weight: 500;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 25px;
+}
+
+.hero-primary-btn,
+.hero-secondary-btn {
+    min-height: 45px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    padding: 0 22px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.hero-primary-btn {
+    color: #fff;
+    background: linear-gradient(110deg, #8c35e8, #b66aff);
+    border: 1px solid rgba(192, 144, 255, 0.4);
+    border-radius: 30px;
+}
+
+.hero-primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(145, 70, 255, 0.3);
+}
+
+.hero-secondary-btn {
+    color: #fff;
+    background: transparent;
+    border: 1px solid rgba(190, 145, 255, 0.55);
+    border-radius: 30px;
+}
+
+.hero-secondary-btn:hover {
+    color: #c79aff;
+    background: rgba(145, 70, 255, 0.1);
+}
+
+/* SOCIAL ICONS */
+
+.hero-socials {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 22px;
+}
+
+.hero-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #eee7f8;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.hero-socials a:hover {
+    color: #b77aff;
+    transform: translateY(-3px);
+}
+
+/* ================================
+   HERO VISUAL
+================================ */
+
+.hero-visual {
+    position: relative;
+    align-self: stretch;
+    min-height: 430px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+/* PURPLE DECORATIVE CIRCLES */
+
+.hero-purple-circle {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hero-circle-one {
+    top: -30px;
+    right: 14%;
+    width: 390px;
+    height: 390px;
+    background: linear-gradient(135deg,
+            #6925a7,
+            #321052 65%,
+            #130b20);
+    opacity: 0.85;
+}
+
+.hero-circle-two {
+    top: 145px;
+    left: 0;
+    width: 300px;
+    height: 230px;
+    background: linear-gradient(135deg,
+            rgba(110, 38, 173, 0.55),
+            rgba(32, 12, 53, 0.05));
+    transform: rotate(-25deg);
+}
+
+.hero-circle-three {
+    bottom: -110px;
+    left: -10%;
+    width: 430px;
+    height: 250px;
+    background: linear-gradient(130deg,
+            #7c2cc4,
+            #361050,
+            transparent);
+    transform: rotate(-20deg);
+}
+
+/* PORTRAIT */
+
+.hero-portrait {
+    position: relative;
+    z-index: 2;
+    width: min(100%, 490px);
+    height: 480px;
+    margin-left: -15px;
+    overflow: hidden;
+}
+
+.hero-portrait-image {
+    object-fit: cover;
+    object-position: center top;
+    filter: saturate(1.08);
+}
+
+/* DECORATIVE SPARKLES */
+
+.hero-sparkle {
+    position: absolute;
+    z-index: 4;
+    color: #fff;
+    font-size: 40px;
+    pointer-events: none;
+}
+
+.sparkle-one {
+    top: 55px;
+    left: 8%;
+}
+
+.sparkle-two {
+    top: 15px;
+    right: 70%;
+    color: #b77aff;
+    font-size: 17px;
+}
+
+/* HANDWRITTEN MANTRA */
+
+.hero-mantra {
+    position: absolute;
+    z-index: 4;
+    top: 32%;
+    right: -2%;
+    color: #fff;
+    font-family: var(--font-display);
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.35;
+    transform: rotate(-10deg);
+    text-shadow: 0 0 15px rgba(177, 105, 255, 0.3);
+}
+
+.hero-mantra::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 110%;
+    height: 2px;
+    background: #b77aff;
+    transform: rotate(-8deg);
+}
+
+/* FLOATING CODE CARD */
+
+.hero-code-card {
+    position: absolute;
+    z-index: 5;
+    right: 0;
+    bottom: 12%;
+    min-width: 205px;
+    padding: 13px 16px 16px;
+    background: rgba(20, 15, 28, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+.code-card-dots {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 13px;
+}
+
+.code-card-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.code-card-dots span:nth-child(1) {
+    background: #ff5f57;
+}
+
+.code-card-dots span:nth-child(2) {
+    background: #febc2e;
+}
+
+.code-card-dots span:nth-child(3) {
+    background: #28c840;
+}
+
+.hero-code-card pre {
+    color: #e7dcf7;
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.code-purple {
+    color: #c87aff;
+}
+
+.code-blue {
+    color: #65d8f4;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1100px) {
+    .hero {
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+
+    .hero-heading {
+        font-size: clamp(40px, 5vw, 58px);
+    }
+
+    .hero-mantra {
+        right: 0;
+        font-size: 19px;
+    }
+
+    .hero-portrait {
+        width: 100%;
+        height: 440px;
+    }
+}
+
+@media (max-width: 800px) {
+    .hero {
+        padding-top: 115px;
+        padding-bottom: 50px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hero-content {
+        padding-bottom: 0;
+    }
+
+    .hero-heading {
+        font-size: clamp(43px, 8vw, 65px);
+    }
+
+    .hero-visual {
+        min-height: 400px;
+        width: 100%;
+    }
+
+    .hero-portrait {
+        width: min(85%, 420px);
+        height: 420px;
+        margin-left: 0;
+    }
+
+    .hero-circle-one {
+        right: 20%;
+    }
+
+    .hero-code-card {
+        right: 3%;
+        bottom: 8%;
+    }
+
+    .hero-mantra {
+        right: 5%;
+        top: 20%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 105px 6% 35px;
+    }
+
+    .availability-badge {
+        font-size: 10px;
+        padding: 8px 12px;
+    }
+
+    .hero-heading {
+        font-size: clamp(37px, 10vw, 48px);
+        letter-spacing: -2.5px;
+    }
+
+    .hero-name {
+        letter-spacing: -2px;
+    }
+
+    .hero-description p {
+        font-size: 12px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .hero-primary-btn,
+    .hero-secondary-btn {
+        min-height: 43px;
+        padding: 0 16px;
+        font-size: 12px;
+    }
+
+    .hero-socials {
+        gap: 20px;
+    }
+
+    .hero-visual {
+        min-height: 340px;
+    }
+
+    .hero-portrait {
+        height: 360px;
+        width: 95%;
+    }
+
+    .hero-circle-one {
+        width: 290px;
+        height: 290px;
+        right: 10%;
+    }
+
+    .hero-circle-two {
+        width: 220px;
+        height: 170px;
+    }
+
+    .hero-circle-three {
+        width: 300px;
+        height: 180px;
+    }
+
+    .hero-sparkle {
+        font-size: 30px;
+    }
+
+    .hero-mantra {
+        right: 0;
+        top: 15%;
+        font-size: 16px;
+    }
+
+    .hero-code-card {
+        right: 0;
+        bottom: 3%;
+        min-width: 175px;
+        padding: 10px 13px;
+    }
+
+    .hero-code-card pre {
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-primary-btn,
+    .hero-secondary-btn,
+    .hero-socials a {
+        transition: none;
+    }
+}
